@@ -50,6 +50,10 @@ params:
     - name: linkedin
       url: "https://www.linkedin.com/in/ardisujaya/"
 
+  label:
+    icon: "/logo.svg"
+    iconHeight: 30
+
   assets:
     disableHLJS: false
     favicon: "/favicon.ico"
