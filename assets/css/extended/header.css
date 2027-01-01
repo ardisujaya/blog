@@ -1,0 +1,5 @@
+/* Show only the icon in the header. The site name stays in the link for screen readers. */
+.logo a {
+    font-size: 0;
+    column-gap: 0;
+}
