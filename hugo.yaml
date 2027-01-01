@@ -69,6 +69,10 @@ params:
 
 menu:
   main:
+    - identifier: tools
+      name: Tools
+      url: https://check.ardisujaya.id
+      weight: 5
     - identifier: search
       name: Search
       url: /search/
